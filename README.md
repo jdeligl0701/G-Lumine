@@ -1,2 +1,17 @@
 # G-Lumine
-G-Lumina is a mobile application that aims to bring together information related to diabetes and nutrition in one place. Its purpose is to facilitate the logging of insulin-related data and to allow users to look up foods and recipes tailored to various dietary needs, such as celiac disease, lactose intolerance, and vegetarian or vegan diets.
+
+Trabajo Fin de Grado - 2º DAM
+Autoras: Julia Delgado Iglesias y María Pérez Jordán 
+
+## Descripción
+
+G-Lumina es una aplicación móvil que busca reunir información sobre 
+diabetes y nutrición en un solo lugar. Su propósito es facilitar el 
+registro de datos relacionados con la insulina y permitir a los 
+usuarios buscar alimentos y recetas adaptados a diversas problemas 
+alimenticios como diabetes , celiaquía, la intolerancia a la lactosa y 
+las dietas vegetarianas o veganas.
+
+## Tecnologías 
+
+Se usaría Flutter + Spring Boot + PostgresSQL

@@ -1,0 +1,34 @@
+# ===== Material de consulta (no se sube) =====
+documentos/
+
+# ===== General =====
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+
+# ===== Flutter (app/) =====
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+app/android/.gradle/
+app/android/local.properties
+app/android/key.properties
+app/ios/Pods/
+app/ios/Flutter/Generated.xcconfig
+app/ios/Flutter/flutter_export_environment.sh
+*.jks
+*.keystore
+
+# ===== Spring Boot (backend/) =====
+backend/target/
+backend/build/
+backend/.gradle/
+*.class
+backend/src/main/resources/application-local.properties
+
+# ===== IDEs =====
+.idea/
+*.iml
