@@ -1,6 +1,6 @@
 # 8. Requisitos
 
-En este apartado se define qué debe hacer G-Lumina (requisitos funcionales) y en qué condiciones debe hacerlo (requisitos no funcionales). Los requisitos desarrollan los objetivos del apartado 2.3 y mantienen los identificadores RF-01 a RF-10 utilizados en la planificación del apartado 4.3.
+En este apartado se define qué debe hacer G-Lumine (requisitos funcionales) y en qué condiciones debe hacerlo (requisitos no funcionales). Los requisitos desarrollan los objetivos del apartado 2.3 y mantienen los identificadores RF-01 a RF-10 utilizados en la planificación del apartado 4.3.
 
 ## 8.1. Criterios de priorización
 
@@ -42,7 +42,7 @@ Estos requisitos afectan a toda la aplicación y se revisan en todos los sprints
 | RNF-07 | Rendimiento | Mostrar los resultados de búsquedas y filtros en menos de 2 segundos. | Medición con el catálogo completo en un dispositivo Android real. |
 | RNF-08 | Compatibilidad | Funcionar en Android, la plataforma prioritaria. La versión para iOS dependerá del tiempo y de los medios. | Pruebas en emuladores con distintos tamaños de pantalla y, si es posible, en un móvil real. |
 | RNF-09 | Mantenibilidad | Separar el código en tres capas: presentación, lógica de negocio y datos. | Revisión de cada cambio por la otra integrante antes de integrarlo. |
-| RNF-10 | Carácter informativo | Indicar de forma visible que G-Lumina no diagnostica, no modifica tratamientos y no sustituye la atención sanitaria. | El aviso aparece en el primer uso y puede consultarse después desde Perfil. |
+| RNF-10 | Carácter informativo | Indicar de forma visible que G-Lumine no diagnostica, no modifica tratamientos y no sustituye la atención sanitaria. | El aviso aparece en el primer uso y puede consultarse después desde Perfil. |
 
 ## 8.4. Fuera del alcance del MVP
 
@@ -57,4 +57,4 @@ Para mantener un alcance realista, estas funciones no forman parte de los requis
 > **Validación de los requisitos**
 > Esta lista se revisará con la tutora antes de empezar a implementarla. Los cambios posteriores se anotarán en el tablero Kanban para mantener la relación entre requisito, sprint y prueba.
 
-El documento original en PDF está en [PI_DAM2_G-Lumina_Requisitos.pdf](PI_DAM2_G-Lumina_Requisitos.pdf).
+El documento original en PDF está en [PI_DAM2_G-Lumine_Requisitos.pdf](PI_DAM2_G-Lumine_Requisitos.pdf).
