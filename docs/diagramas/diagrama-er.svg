@@ -1,0 +1,459 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="960" viewBox="0 0 1820 960" font-family="Arial, Helvetica, sans-serif">
+<rect width="1820" height="960" fill="#fff"/>
+<text x="40" y="44" font-size="20" font-weight="bold" fill="#2b4a6f">Diagrama Entidad-Relación de G-Lumine</text>
+<polyline points="430,174 320,174" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="422" y1="167" x2="422" y2="181" stroke="#444" stroke-width="1.5"/>
+<line x1="416" y1="167" x2="416" y2="181" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="174" x2="320" y2="182" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="174" x2="320" y2="174" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="174" x2="320" y2="166" stroke="#444" stroke-width="1.5"/>
+<circle cx="340" cy="174" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="430,196.6 355,196.6 355,404 320,404" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="422" y1="189.6" x2="422" y2="203.6" stroke="#444" stroke-width="1.5"/>
+<line x1="416" y1="189.6" x2="416" y2="203.6" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="404" x2="320" y2="412" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="404" x2="320" y2="404" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="404" x2="320" y2="396" stroke="#444" stroke-width="1.5"/>
+<circle cx="340" cy="404" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="430,241.7 392,241.7 392,614 320,614" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="422" y1="234.7" x2="422" y2="248.7" stroke="#444" stroke-width="1.5"/>
+<line x1="416" y1="234.7" x2="416" y2="248.7" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="614" x2="320" y2="622" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="614" x2="320" y2="614" stroke="#444" stroke-width="1.5"/>
+<line x1="333" y1="614" x2="320" y2="606" stroke="#444" stroke-width="1.5"/>
+<circle cx="340" cy="614" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="570,268 570,382" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="563" y1="276" x2="577" y2="276" stroke="#444" stroke-width="1.5"/>
+<line x1="563" y1="282" x2="577" y2="282" stroke="#444" stroke-width="1.5"/>
+<line x1="570" y1="369" x2="578" y2="382" stroke="#444" stroke-width="1.5"/>
+<line x1="570" y1="369" x2="570" y2="382" stroke="#444" stroke-width="1.5"/>
+<line x1="570" y1="369" x2="562" y2="382" stroke="#444" stroke-width="1.5"/>
+<circle cx="570" cy="362" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="800,416 710,416" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="792" y1="409" x2="792" y2="423" stroke="#444" stroke-width="1.5"/>
+<line x1="786" y1="409" x2="786" y2="423" stroke="#444" stroke-width="1.5"/>
+<line x1="723" y1="416" x2="710" y2="424" stroke="#444" stroke-width="1.5"/>
+<line x1="723" y1="416" x2="710" y2="416" stroke="#444" stroke-width="1.5"/>
+<line x1="723" y1="416" x2="710" y2="408" stroke="#444" stroke-width="1.5"/>
+<circle cx="730" cy="416" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="1080,394 1115,394 1115,214 1150,214" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1088" y1="401" x2="1088" y2="387" stroke="#444" stroke-width="1.5"/>
+<line x1="1094" y1="401" x2="1094" y2="387" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="214" x2="1150" y2="206" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="214" x2="1150" y2="214" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="214" x2="1150" y2="222" stroke="#444" stroke-width="1.5"/>
+<circle cx="1130" cy="214" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="1080,438 1115,438 1115,654 1150,654" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1088" y1="445" x2="1088" y2="431" stroke="#444" stroke-width="1.5"/>
+<line x1="1094" y1="445" x2="1094" y2="431" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="654" x2="1150" y2="646" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="654" x2="1150" y2="654" stroke="#444" stroke-width="1.5"/>
+<line x1="1137" y1="654" x2="1150" y2="662" stroke="#444" stroke-width="1.5"/>
+<circle cx="1130" cy="654" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="1500,214 1430,214" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1492" y1="207" x2="1492" y2="221" stroke="#444" stroke-width="1.5"/>
+<line x1="1486" y1="207" x2="1486" y2="221" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="214" x2="1430" y2="222" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="214" x2="1430" y2="214" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="214" x2="1430" y2="206" stroke="#444" stroke-width="1.5"/>
+<circle cx="1450" cy="214" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="1500,737.6 1465,737.6 1465,654 1430,654" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1492" y1="730.6" x2="1492" y2="744.6" stroke="#444" stroke-width="1.5"/>
+<line x1="1486" y1="730.6" x2="1486" y2="744.6" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="654" x2="1430" y2="662" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="654" x2="1430" y2="654" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="654" x2="1430" y2="646" stroke="#444" stroke-width="1.5"/>
+<circle cx="1450" cy="654" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<polyline points="1500,794 1430,794" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1492" y1="787" x2="1492" y2="801" stroke="#444" stroke-width="1.5"/>
+<line x1="1486" y1="787" x2="1486" y2="801" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="794" x2="1430" y2="802" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="794" x2="1430" y2="794" stroke="#444" stroke-width="1.5"/>
+<line x1="1443" y1="794" x2="1430" y2="786" stroke="#444" stroke-width="1.5"/>
+<line x1="1448" y1="801" x2="1448" y2="787" stroke="#444" stroke-width="1.5"/>
+<polyline points="1640,700 1640,648" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1647" y1="692" x2="1633" y2="692" stroke="#444" stroke-width="1.5"/>
+<line x1="1647" y1="686" x2="1633" y2="686" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="661" x2="1632" y2="648" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="661" x2="1640" y2="648" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="661" x2="1648" y2="648" stroke="#444" stroke-width="1.5"/>
+<line x1="1633" y1="666" x2="1647" y2="666" stroke="#444" stroke-width="1.5"/>
+<polyline points="1640,428 1640,500" fill="none" stroke="#444" stroke-width="1.5"/>
+<line x1="1633" y1="436" x2="1647" y2="436" stroke="#444" stroke-width="1.5"/>
+<circle cx="1640" cy="446" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="487" x2="1648" y2="500" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="487" x2="1640" y2="500" stroke="#444" stroke-width="1.5"/>
+<line x1="1640" y1="487" x2="1632" y2="500" stroke="#444" stroke-width="1.5"/>
+<circle cx="1640" cy="480" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<rect x="430" y="80" width="280" height="188" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="430" y="80" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="570.0" y="99" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">usuario</text>
+<rect x="430.75" y="108" width="278.5" height="20" fill="#e3eefb"/>
+<text x="438" y="122" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="478" y="122" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="612" y="122" font-size="12" fill="#555">BIGINT</text>
+<line x1="430" y1="128" x2="710" y2="128" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="142" font-size="10" font-weight="bold" fill="#2b4a6f">UK</text>
+<text x="478" y="142" font-size="12" fill="#111">email</text>
+<text x="612" y="142" font-size="12" fill="#555">VARCHAR(255)</text>
+<line x1="430" y1="148" x2="710" y2="148" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="162" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="162" font-size="12" fill="#111">password_hash</text>
+<text x="612" y="162" font-size="12" fill="#555">VARCHAR(255)</text>
+<line x1="430" y1="168" x2="710" y2="168" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="182" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="182" font-size="12" fill="#111">nombre</text>
+<text x="612" y="182" font-size="12" fill="#555">VARCHAR(100)</text>
+<line x1="430" y1="188" x2="710" y2="188" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="202" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="202" font-size="12" fill="#111">unidad_glucosa</text>
+<text x="612" y="202" font-size="12" fill="#555">VARCHAR(10)</text>
+<line x1="430" y1="208" x2="710" y2="208" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="222" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="222" font-size="12" fill="#111">consentimiento_en</text>
+<text x="612" y="222" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="430" y1="228" x2="710" y2="228" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="242" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="242" font-size="12" fill="#111">aviso_aceptado_en</text>
+<text x="612" y="242" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="430" y1="248" x2="710" y2="248" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="262" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="478" y="262" font-size="12" fill="#111">creado_en</text>
+<text x="612" y="262" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="474" y1="108" x2="474" y2="268" stroke="#d5dde8" stroke-width="1"/>
+<rect x="40" y="80" width="280" height="188" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="40" y="80" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="180.0" y="99" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">registro_insulina</text>
+<rect x="40.75" y="108" width="278.5" height="20" fill="#e3eefb"/>
+<text x="48" y="122" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="88" y="122" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="222" y="122" font-size="12" fill="#555">UUID</text>
+<line x1="40" y1="128" x2="320" y2="128" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="142" font-size="10" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="88" y="142" font-size="12" fill="#111">usuario_id</text>
+<text x="222" y="142" font-size="12" fill="#555">BIGINT</text>
+<line x1="40" y1="148" x2="320" y2="148" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="162" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="162" font-size="12" fill="#111">tipo</text>
+<text x="222" y="162" font-size="12" fill="#555">VARCHAR(20)</text>
+<line x1="40" y1="168" x2="320" y2="168" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="182" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="182" font-size="12" fill="#111">cantidad</text>
+<text x="222" y="182" font-size="12" fill="#555">NUMERIC(5,1)</text>
+<line x1="40" y1="188" x2="320" y2="188" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="202" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="202" font-size="12" fill="#111">fecha_hora</text>
+<text x="222" y="202" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="40" y1="208" x2="320" y2="208" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="222" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="222" font-size="12" fill="#111">notas</text>
+<text x="222" y="222" font-size="12" fill="#555">VARCHAR(255)</text>
+<line x1="40" y1="228" x2="320" y2="228" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="242" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="242" font-size="12" fill="#111">creado_en</text>
+<text x="222" y="242" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="40" y1="248" x2="320" y2="248" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="262" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="262" font-size="12" fill="#111">actualizado_en</text>
+<text x="222" y="262" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="84" y1="108" x2="84" y2="268" stroke="#d5dde8" stroke-width="1"/>
+<rect x="40" y="320" width="280" height="168" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="40" y="320" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="180.0" y="339" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">registro_glucosa</text>
+<rect x="40.75" y="348" width="278.5" height="20" fill="#e3eefb"/>
+<text x="48" y="362" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="88" y="362" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="222" y="362" font-size="12" fill="#555">UUID</text>
+<line x1="40" y1="368" x2="320" y2="368" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="382" font-size="10" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="88" y="382" font-size="12" fill="#111">usuario_id</text>
+<text x="222" y="382" font-size="12" fill="#555">BIGINT</text>
+<line x1="40" y1="388" x2="320" y2="388" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="402" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="402" font-size="12" fill="#111">valor</text>
+<text x="222" y="402" font-size="12" fill="#555">NUMERIC(5,1)</text>
+<line x1="40" y1="408" x2="320" y2="408" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="422" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="422" font-size="12" fill="#111">fecha_hora</text>
+<text x="222" y="422" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="40" y1="428" x2="320" y2="428" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="442" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="442" font-size="12" fill="#111">notas</text>
+<text x="222" y="442" font-size="12" fill="#555">VARCHAR(255)</text>
+<line x1="40" y1="448" x2="320" y2="448" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="462" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="462" font-size="12" fill="#111">creado_en</text>
+<text x="222" y="462" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="40" y1="468" x2="320" y2="468" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="482" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="482" font-size="12" fill="#111">actualizado_en</text>
+<text x="222" y="482" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="84" y1="348" x2="84" y2="488" stroke="#d5dde8" stroke-width="1"/>
+<rect x="40" y="540" width="280" height="148" fill="#fff" stroke="#2b4a6f" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="40" y="540" width="280" height="28" fill="#6b819c" stroke="#6b819c" stroke-width="1.5"/>
+<text x="180.0" y="559" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">recordatorio  (opcional)</text>
+<rect x="40.75" y="568" width="278.5" height="20" fill="#e3eefb"/>
+<text x="48" y="582" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="88" y="582" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="222" y="582" font-size="12" fill="#555">BIGINT</text>
+<line x1="40" y1="588" x2="320" y2="588" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="602" font-size="10" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="88" y="602" font-size="12" fill="#111">usuario_id</text>
+<text x="222" y="602" font-size="12" fill="#555">BIGINT</text>
+<line x1="40" y1="608" x2="320" y2="608" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="622" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="622" font-size="12" fill="#111">titulo</text>
+<text x="222" y="622" font-size="12" fill="#555">VARCHAR(100)</text>
+<line x1="40" y1="628" x2="320" y2="628" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="642" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="642" font-size="12" fill="#111">hora</text>
+<text x="222" y="642" font-size="12" fill="#555">TIME</text>
+<line x1="40" y1="648" x2="320" y2="648" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="662" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="662" font-size="12" fill="#111">dias_semana</text>
+<text x="222" y="662" font-size="12" fill="#555">VARCHAR(13)</text>
+<line x1="40" y1="668" x2="320" y2="668" stroke="#d5dde8" stroke-width="1"/>
+<text x="48" y="682" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="88" y="682" font-size="12" fill="#111">activo</text>
+<text x="222" y="682" font-size="12" fill="#555">BOOLEAN</text>
+<line x1="84" y1="568" x2="84" y2="688" stroke="#d5dde8" stroke-width="1"/>
+<rect x="430" y="382" width="280" height="68" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="430" y="382" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="570.0" y="401" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">usuario_necesidad</text>
+<rect x="430.75" y="410" width="278.5" height="20" fill="#e3eefb"/>
+<text x="438" y="424" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="478" y="424" font-size="12" fill="#111" font-weight="bold">usuario_id</text>
+<text x="612" y="424" font-size="12" fill="#555">BIGINT</text>
+<rect x="430.75" y="430" width="278.5" height="20" fill="#e3eefb"/>
+<line x1="430" y1="430" x2="710" y2="430" stroke="#d5dde8" stroke-width="1"/>
+<text x="438" y="444" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="478" y="444" font-size="12" fill="#111" font-weight="bold">necesidad_id</text>
+<text x="612" y="444" font-size="12" fill="#555">SMALLINT</text>
+<line x1="474" y1="410" x2="474" y2="450" stroke="#d5dde8" stroke-width="1"/>
+<rect x="800" y="372" width="280" height="88" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="800" y="372" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="940.0" y="391" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">necesidad_alimentaria</text>
+<rect x="800.75" y="400" width="278.5" height="20" fill="#e3eefb"/>
+<text x="808" y="414" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="848" y="414" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="982" y="414" font-size="12" fill="#555">SMALLINT</text>
+<line x1="800" y1="420" x2="1080" y2="420" stroke="#d5dde8" stroke-width="1"/>
+<text x="808" y="434" font-size="10" font-weight="bold" fill="#2b4a6f">UK</text>
+<text x="848" y="434" font-size="12" fill="#111">codigo</text>
+<text x="982" y="434" font-size="12" fill="#555">VARCHAR(30)</text>
+<line x1="800" y1="440" x2="1080" y2="440" stroke="#d5dde8" stroke-width="1"/>
+<text x="808" y="454" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="848" y="454" font-size="12" fill="#111">nombre</text>
+<text x="982" y="454" font-size="12" fill="#555">VARCHAR(50)</text>
+<line x1="844" y1="400" x2="844" y2="460" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1150" y="180" width="280" height="68" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1150" y="180" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1290.0" y="199" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">alimento_necesidad</text>
+<rect x="1150.75" y="208" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1158" y="222" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="1198" y="222" font-size="12" fill="#111" font-weight="bold">alimento_id</text>
+<text x="1332" y="222" font-size="12" fill="#555">BIGINT</text>
+<rect x="1150.75" y="228" width="278.5" height="20" fill="#e3eefb"/>
+<line x1="1150" y1="228" x2="1430" y2="228" stroke="#d5dde8" stroke-width="1"/>
+<text x="1158" y="242" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="1198" y="242" font-size="12" fill="#111" font-weight="bold">necesidad_id</text>
+<text x="1332" y="242" font-size="12" fill="#555">SMALLINT</text>
+<line x1="1194" y1="208" x2="1194" y2="248" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1150" y="620" width="280" height="68" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1150" y="620" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1290.0" y="639" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">receta_necesidad</text>
+<rect x="1150.75" y="648" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1158" y="662" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="1198" y="662" font-size="12" fill="#111" font-weight="bold">receta_id</text>
+<text x="1332" y="662" font-size="12" fill="#555">BIGINT</text>
+<rect x="1150.75" y="668" width="278.5" height="20" fill="#e3eefb"/>
+<line x1="1150" y1="668" x2="1430" y2="668" stroke="#d5dde8" stroke-width="1"/>
+<text x="1158" y="682" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="1198" y="682" font-size="12" fill="#111" font-weight="bold">necesidad_id</text>
+<text x="1332" y="682" font-size="12" fill="#555">SMALLINT</text>
+<line x1="1194" y1="648" x2="1194" y2="688" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1150" y="750" width="280" height="88" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1150" y="750" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1290.0" y="769" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">paso_receta</text>
+<rect x="1150.75" y="778" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1158" y="792" font-size="10" font-weight="bold" fill="#2b4a6f">PK FK</text>
+<text x="1198" y="792" font-size="12" fill="#111" font-weight="bold">receta_id</text>
+<text x="1332" y="792" font-size="12" fill="#555">BIGINT</text>
+<rect x="1150.75" y="798" width="278.5" height="20" fill="#e3eefb"/>
+<line x1="1150" y1="798" x2="1430" y2="798" stroke="#d5dde8" stroke-width="1"/>
+<text x="1158" y="812" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="1198" y="812" font-size="12" fill="#111" font-weight="bold">numero</text>
+<text x="1332" y="812" font-size="12" fill="#555">SMALLINT</text>
+<line x1="1150" y1="818" x2="1430" y2="818" stroke="#d5dde8" stroke-width="1"/>
+<text x="1158" y="832" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1198" y="832" font-size="12" fill="#111">descripcion</text>
+<text x="1332" y="832" font-size="12" fill="#555">TEXT</text>
+<line x1="1194" y1="778" x2="1194" y2="838" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1500" y="80" width="280" height="348" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1500" y="80" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1640.0" y="99" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">alimento</text>
+<rect x="1500.75" y="108" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1508" y="122" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="1548" y="122" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="1682" y="122" font-size="12" fill="#555">BIGINT</text>
+<line x1="1500" y1="128" x2="1780" y2="128" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="142" font-size="10" font-weight="bold" fill="#2b4a6f">UK</text>
+<text x="1548" y="142" font-size="12" fill="#111">codigo_off</text>
+<text x="1682" y="142" font-size="12" fill="#555">VARCHAR(20)</text>
+<line x1="1500" y1="148" x2="1780" y2="148" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="162" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="162" font-size="12" fill="#111">nombre</text>
+<text x="1682" y="162" font-size="12" fill="#555">VARCHAR(200)</text>
+<line x1="1500" y1="168" x2="1780" y2="168" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="182" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="182" font-size="12" fill="#111">marca</text>
+<text x="1682" y="182" font-size="12" fill="#555">VARCHAR(100)</text>
+<line x1="1500" y1="188" x2="1780" y2="188" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="202" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="202" font-size="12" fill="#111">categoria</text>
+<text x="1682" y="202" font-size="12" fill="#555">VARCHAR(100)</text>
+<line x1="1500" y1="208" x2="1780" y2="208" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="222" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="222" font-size="12" fill="#111">ingredientes</text>
+<text x="1682" y="222" font-size="12" fill="#555">TEXT</text>
+<line x1="1500" y1="228" x2="1780" y2="228" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="242" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="242" font-size="12" fill="#111">kcal_100g</text>
+<text x="1682" y="242" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="248" x2="1780" y2="248" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="262" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="262" font-size="12" fill="#111">hidratos_100g</text>
+<text x="1682" y="262" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="268" x2="1780" y2="268" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="282" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="282" font-size="12" fill="#111">azucares_100g</text>
+<text x="1682" y="282" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="288" x2="1780" y2="288" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="302" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="302" font-size="12" fill="#111">grasas_100g</text>
+<text x="1682" y="302" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="308" x2="1780" y2="308" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="322" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="322" font-size="12" fill="#111">proteinas_100g</text>
+<text x="1682" y="322" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="328" x2="1780" y2="328" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="342" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="342" font-size="12" fill="#111">fibra_100g</text>
+<text x="1682" y="342" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="348" x2="1780" y2="348" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="362" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="362" font-size="12" fill="#111">sal_100g</text>
+<text x="1682" y="362" font-size="12" fill="#555">NUMERIC(6,2)</text>
+<line x1="1500" y1="368" x2="1780" y2="368" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="382" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="382" font-size="12" fill="#111">por_100ml</text>
+<text x="1682" y="382" font-size="12" fill="#555">BOOLEAN</text>
+<line x1="1500" y1="388" x2="1780" y2="388" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="402" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="402" font-size="12" fill="#111">fuente</text>
+<text x="1682" y="402" font-size="12" fill="#555">VARCHAR(50)</text>
+<line x1="1500" y1="408" x2="1780" y2="408" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="422" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="422" font-size="12" fill="#111">actualizado_en</text>
+<text x="1682" y="422" font-size="12" fill="#555">TIMESTAMP</text>
+<line x1="1544" y1="108" x2="1544" y2="428" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1500" y="500" width="280" height="148" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1500" y="500" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1640.0" y="519" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">ingrediente_receta</text>
+<rect x="1500.75" y="528" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1508" y="542" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="1548" y="542" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="1682" y="542" font-size="12" fill="#555">BIGINT</text>
+<line x1="1500" y1="548" x2="1780" y2="548" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="562" font-size="10" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="1548" y="562" font-size="12" fill="#111">receta_id</text>
+<text x="1682" y="562" font-size="12" fill="#555">BIGINT</text>
+<line x1="1500" y1="568" x2="1780" y2="568" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="582" font-size="10" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="1548" y="582" font-size="12" fill="#111">alimento_id</text>
+<text x="1682" y="582" font-size="12" fill="#555">BIGINT</text>
+<line x1="1500" y1="588" x2="1780" y2="588" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="602" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="602" font-size="12" fill="#111">nombre</text>
+<text x="1682" y="602" font-size="12" fill="#555">VARCHAR(100)</text>
+<line x1="1500" y1="608" x2="1780" y2="608" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="622" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="622" font-size="12" fill="#111">cantidad</text>
+<text x="1682" y="622" font-size="12" fill="#555">NUMERIC(7,2)</text>
+<line x1="1500" y1="628" x2="1780" y2="628" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="642" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="642" font-size="12" fill="#111">unidad</text>
+<text x="1682" y="642" font-size="12" fill="#555">VARCHAR(20)</text>
+<line x1="1544" y1="528" x2="1544" y2="648" stroke="#d5dde8" stroke-width="1"/>
+<rect x="1500" y="700" width="280" height="188" fill="#fff" stroke="#2b4a6f" stroke-width="1.5"/>
+<rect x="1500" y="700" width="280" height="28" fill="#2b4a6f" stroke="#2b4a6f" stroke-width="1.5"/>
+<text x="1640.0" y="719" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">receta</text>
+<rect x="1500.75" y="728" width="278.5" height="20" fill="#e3eefb"/>
+<text x="1508" y="742" font-size="10" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="1548" y="742" font-size="12" fill="#111" font-weight="bold">id</text>
+<text x="1682" y="742" font-size="12" fill="#555">BIGINT</text>
+<line x1="1500" y1="748" x2="1780" y2="748" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="762" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="762" font-size="12" fill="#111">titulo</text>
+<text x="1682" y="762" font-size="12" fill="#555">VARCHAR(150)</text>
+<line x1="1500" y1="768" x2="1780" y2="768" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="782" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="782" font-size="12" fill="#111">descripcion</text>
+<text x="1682" y="782" font-size="12" fill="#555">TEXT</text>
+<line x1="1500" y1="788" x2="1780" y2="788" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="802" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="802" font-size="12" fill="#111">categoria</text>
+<text x="1682" y="802" font-size="12" fill="#555">VARCHAR(50)</text>
+<line x1="1500" y1="808" x2="1780" y2="808" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="822" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="822" font-size="12" fill="#111">dificultad</text>
+<text x="1682" y="822" font-size="12" fill="#555">VARCHAR(10)</text>
+<line x1="1500" y1="828" x2="1780" y2="828" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="842" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="842" font-size="12" fill="#111">tiempo_minutos</text>
+<text x="1682" y="842" font-size="12" fill="#555">SMALLINT</text>
+<line x1="1500" y1="848" x2="1780" y2="848" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="862" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="862" font-size="12" fill="#111">raciones</text>
+<text x="1682" y="862" font-size="12" fill="#555">SMALLINT</text>
+<line x1="1500" y1="868" x2="1780" y2="868" stroke="#d5dde8" stroke-width="1"/>
+<text x="1508" y="882" font-size="10" font-weight="bold" fill="#2b4a6f"></text>
+<text x="1548" y="882" font-size="12" fill="#111">imagen_url</text>
+<text x="1682" y="882" font-size="12" fill="#555">VARCHAR(255)</text>
+<line x1="1544" y1="728" x2="1544" y2="888" stroke="#d5dde8" stroke-width="1"/>
+<rect x="40" y="740" width="720" height="180" fill="#f7f9fc" stroke="#c9d3e0"/>
+<text x="56" y="766" font-size="14" font-weight="bold" fill="#2b4a6f">Leyenda</text>
+<text x="56" y="796" font-size="11" font-weight="bold" fill="#2b4a6f">PK</text>
+<text x="86" y="796" font-size="12" fill="#111">Clave primaria</text>
+<text x="56" y="820" font-size="11" font-weight="bold" fill="#2b4a6f">FK</text>
+<text x="86" y="820" font-size="12" fill="#111">Clave foránea</text>
+<text x="56" y="844" font-size="11" font-weight="bold" fill="#2b4a6f">UK</text>
+<text x="86" y="844" font-size="12" fill="#111">Valor único</text>
+<rect x="56" y="868" width="44" height="22" fill="#fff" stroke="#2b4a6f" stroke-dasharray="6 4"/>
+<text x="110" y="884" font-size="12" fill="#111">Tabla opcional (RF-10)</text>
+<line x1="340" y1="792" x2="420" y2="792" stroke="#444" stroke-width="1.5"/>
+<line x1="412" y1="785" x2="412" y2="799" stroke="#444" stroke-width="1.5"/>
+<line x1="406" y1="785" x2="406" y2="799" stroke="#444" stroke-width="1.5"/>
+<line x1="420" y1="782" x2="420" y2="802" stroke="#2b4a6f" stroke-width="2"/>
+<text x="436" y="796" font-size="12" fill="#111">Exactamente uno</text>
+<line x1="340" y1="824" x2="420" y2="824" stroke="#444" stroke-width="1.5"/>
+<line x1="412" y1="817" x2="412" y2="831" stroke="#444" stroke-width="1.5"/>
+<circle cx="402" cy="824" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<line x1="420" y1="814" x2="420" y2="834" stroke="#2b4a6f" stroke-width="2"/>
+<text x="436" y="828" font-size="12" fill="#111">Cero o uno</text>
+<line x1="340" y1="856" x2="420" y2="856" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="856" x2="420" y2="848" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="856" x2="420" y2="856" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="856" x2="420" y2="864" stroke="#444" stroke-width="1.5"/>
+<line x1="402" y1="849" x2="402" y2="863" stroke="#444" stroke-width="1.5"/>
+<line x1="420" y1="846" x2="420" y2="866" stroke="#2b4a6f" stroke-width="2"/>
+<text x="436" y="860" font-size="12" fill="#111">Uno o muchos</text>
+<line x1="340" y1="888" x2="420" y2="888" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="888" x2="420" y2="880" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="888" x2="420" y2="888" stroke="#444" stroke-width="1.5"/>
+<line x1="407" y1="888" x2="420" y2="896" stroke="#444" stroke-width="1.5"/>
+<circle cx="400" cy="888" r="5" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<line x1="420" y1="878" x2="420" y2="898" stroke="#2b4a6f" stroke-width="2"/>
+<text x="436" y="892" font-size="12" fill="#111">Cero o muchos</text>
+<text x="340" y="912" font-size="11" fill="#555">El símbolo se lee junto a la tabla que toca.</text>
+</svg>
