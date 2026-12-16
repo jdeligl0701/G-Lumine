@@ -49,7 +49,7 @@ El archivo editable del diagrama está en [diagramas/diagrama-er.drawio](diagram
 - **La contraseña nunca se guarda tal cual.** Solo se guarda su hash, en `password_hash` (RNF-02). El correo es único, de modo que no puede haber dos cuentas con el mismo (RF-11).
 - **Los alimentos se guardan en el servidor.** Los datos de Open Food Facts se copian en `alimento` la primera vez que se consultan. Así las búsquedas son más rápidas (RNF-07), se pueden etiquetar con las necesidades alimentarias y se indica la fuente (RF-05). `codigo_off` es el código del producto en Open Food Facts y evita guardarlo dos veces.
 - **Los valores nutricionales son por 100 g** y pueden quedar vacíos, porque Open Food Facts no siempre los tiene todos.
-- **Los valores con opciones fijas se guardan como texto con una restricción `CHECK`:** `tipo` de insulina (por ejemplo, `RAPIDA`, `LENTA`, `MIXTA`), `dificultad` (`FACIL`, `MEDIA`, `DIFICIL`) y `unidad_glucosa` (`mg/dL`, `mmol/L`). En Java se representan con un `enum`.
+- **Los valores con opciones fijas se guardan como texto con una restricción `CHECK`:** `tipo` de insulina (por ejemplo, `RAPIDA`, `LENTA`, `MIXTA`), `dificultad` (`FACIL`, `MEDIA`, `DIFICIL`) y `unidad_glucosa` (`MG_DL` para mg/dL, `MMOL_L` para mmol/L). En Java se representan con un `enum`.
 - **Las cantidades deben ser mayores que cero.** `cantidad` de insulina y `valor` de glucosa llevan una restricción `CHECK (> 0)`, igual que la validación de la aplicación (RF-01, RF-12).
 - **Los recordatorios son opcionales.** La tabla `recordatorio` aparece con borde discontinuo porque solo se implementará si da tiempo (RF-10).
 
