@@ -32,3 +32,4 @@ backend/src/main/resources/application-local.properties
 # ===== IDEs =====
 .idea/
 *.iml
+.vscode/
