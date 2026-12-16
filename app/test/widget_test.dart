@@ -101,6 +101,7 @@ void main() {
 
     testWidgets('comprueba la longitud y que las contraseñas coinciden', (tester) async {
       await abrirRegistro(tester);
+      expect(find.text('Al menos 8 caracteres.'), findsOneWidget);
 
       await tester.enterText(campo('Nombre'), 'Luis');
       await tester.enterText(campo('Correo electrónico'), 'luis@mail.com');
@@ -110,6 +111,8 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('La contraseña debe tener al menos 8 caracteres'), findsOneWidget);
+      // The hint hides while there is an error, so the two texts do not pile up (found on the emulator)
+      expect(find.text('Al menos 8 caracteres.'), findsNothing);
       expect(find.text('Las contraseñas no coinciden'), findsOneWidget);
       expect(backend.peticiones, isEmpty);
     });

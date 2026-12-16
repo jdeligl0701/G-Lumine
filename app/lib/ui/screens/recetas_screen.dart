@@ -64,7 +64,8 @@ class _RecetasScreenState extends State<RecetasScreen> {
                 onPressed: _abrirFiltros,
                 icon: Badge(
                   isLabelVisible: avanzados > 0,
-                  label: Text('$avanzados'),
+                  // The tooltip already says how many: the number alone would be read as "2"
+                  label: ExcludeSemantics(child: Text('$avanzados')),
                   child: const Icon(Icons.tune),
                 ),
               ),
@@ -161,13 +162,15 @@ class _RecetasScreenState extends State<RecetasScreen> {
             }
             final receta = _recetas.recetas[i - 1];
             final esUltima = i == _recetas.recetas.length;
+            // stretch: every card takes the full width, whatever the length of its title
             return Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 _TarjetaReceta(receta: receta, alPulsar: () => _abrirReceta(receta)),
                 if (esUltima && _recetas.cargandoMas)
                   const Padding(
                     padding: EdgeInsets.all(16),
-                    child: CircularProgressIndicator(semanticsLabel: 'Cargando más recetas'),
+                    child: Center(child: CircularProgressIndicator(semanticsLabel: 'Cargando más recetas')),
                   ),
                 if (esUltima && _recetas.error != null) ...[
                   const SizedBox(height: 8),

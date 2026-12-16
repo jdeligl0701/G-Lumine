@@ -44,6 +44,7 @@ abstract class BusquedaPaginada<F, T> extends ChangeNotifier {
   Timer? _temporizador;
   int _busqueda = 0; // Number of the latest search: older answers are ignored
   bool _cerrado = false;
+  bool _cargandoNecesidades = false;
 
   F get filtros => _filtros;
   List<Necesidad> get necesidades => _necesidades;
@@ -67,7 +68,7 @@ abstract class BusquedaPaginada<F, T> extends ChangeNotifier {
   F conTexto(F filtros, String texto);
 
   /// Loads the dietary needs for the chips and the first results.
-  Future<void> iniciar() => Future.wait([_cargarNecesidades(), buscar()]);
+  Future<void> iniciar() => buscar();
 
   /// Search by name, after a short pause in the typing.
   void cambiarTexto(String texto) {
@@ -89,6 +90,8 @@ abstract class BusquedaPaginada<F, T> extends ChangeNotifier {
     _temporizador?.cancel();
     final token = _auth.sesion?.token;
     if (token == null) return;
+    // Also asks again for the chips if they could not be loaded (for example, with no connection)
+    final necesidades = _cargarNecesidades();
     final numero = ++_busqueda;
     _cargando = true;
     _cargandoMas = false;
@@ -108,6 +111,7 @@ abstract class BusquedaPaginada<F, T> extends ChangeNotifier {
         _avisar();
       }
     }
+    await necesidades;
   }
 
   /// Next page, when the user reaches the end of the list.
@@ -141,12 +145,15 @@ abstract class BusquedaPaginada<F, T> extends ChangeNotifier {
 
   Future<void> _cargarNecesidades() async {
     final token = _auth.sesion?.token;
-    if (token == null || _necesidades.isNotEmpty) return;
+    if (token == null || _necesidades.isNotEmpty || _cargandoNecesidades) return;
+    _cargandoNecesidades = true;
     try {
       _necesidades = await pedirNecesidades(token);
       _avisar();
     } on ApiException {
-      // Without the list the chips are not shown; the search still works
+      // Without the list the chips are not shown; the search still works, and the next one tries again
+    } finally {
+      _cargandoNecesidades = false;
     }
   }
 

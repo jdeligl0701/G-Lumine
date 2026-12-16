@@ -30,6 +30,7 @@ import com.glumine.backend.model.NecesidadAlimentaria;
 final class ConversorProductoOff {
 
 	private static final Pattern PREFIJO_IDIOMA = Pattern.compile("^[a-z]{2}:");
+	private static final Pattern ESPACIOS = Pattern.compile("\\s+");
 	private static final Pattern CODIGO = Pattern.compile("\\d{1,20}");
 	/** Brands that come as an internal code, for example "leon-the-baker". */
 	private static final Pattern MARCA_COMO_CODIGO = Pattern.compile("[a-z0-9]+(-[a-z0-9]+)*");
@@ -153,8 +154,9 @@ final class ConversorProductoOff {
 				.toString();
 	}
 
+	/** The text without spaces at the ends nor repeated spaces ("Leche  sin lactosa"), or null if empty. */
 	private static String texto(String valor) {
-		return valor == null || valor.isBlank() ? null : valor.trim();
+		return valor == null || valor.isBlank() ? null : ESPACIOS.matcher(valor.trim()).replaceAll(" ");
 	}
 
 	private static String recortar(String texto, int maximo) {

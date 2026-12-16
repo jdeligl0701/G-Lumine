@@ -76,6 +76,16 @@ class ConversorProductoOffTest {
 	}
 
 	@Test
+	void losEspaciosRepetidosSeQuitan() {
+		// Found on the emulator: "Leche  sin lactosa" (Covap) came with two spaces
+		ProductoOff leche = new ProductoOff("123", "  Leche  sin \t lactosa ", null, List.of("Central   Lechera"),
+				List.of(), List.of(), List.of(), null, null, null, Map.of());
+
+		assertThat(ConversorProductoOff.nombre(leche)).isEqualTo("Leche sin lactosa");
+		assertThat(ConversorProductoOff.marca(leche)).isEqualTo("Central Lechera");
+	}
+
+	@Test
 	void sinNombreOConCodigoRaroNoSeGuarda() {
 		ProductoOff sinNombre = new ProductoOff("123", " ", null, List.of(), List.of(), List.of(), List.of(),
 				null, null, null, Map.of());

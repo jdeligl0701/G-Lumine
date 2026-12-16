@@ -123,13 +123,7 @@ class _RegistroScreenState extends State<RegistroScreen> {
                         errorServidor: _erroresCampos['password'],
                         autofillHints: const [AutofillHints.newPassword],
                         textInputAction: TextInputAction.next,
-                      ),
-                      Padding(
-                        padding: const EdgeInsets.fromLTRB(12, 4, 12, 0),
-                        child: Text(
-                          'Al menos 8 caracteres.',
-                          style: Theme.of(context).textTheme.bodySmall,
-                        ),
+                        ayuda: 'Al menos 8 caracteres.',
                       ),
                       const SizedBox(height: 16),
                       CampoContrasena(

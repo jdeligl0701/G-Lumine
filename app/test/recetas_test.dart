@@ -47,6 +47,17 @@ void main() {
       expect(find.descendant(of: tarjeta('Ensalada de garbanzos'), matching: find.text('Fácil')), findsOneWidget);
     });
 
+    testWidgets('todas las tarjetas ocupan el mismo ancho, sea cual sea su título', (tester) async {
+      await abrirRecetas(tester);
+
+      // Found on the emulator: short titles made narrower cards
+      final anchos = {
+        for (final titulo in ['Ensalada de garbanzos', 'Lentejas estofadas', 'Tortilla de calabacín'])
+          tester.getSize(tarjeta(titulo)).width,
+      };
+      expect(anchos, hasLength(1));
+    });
+
     testWidgets('al pulsar una receta se ve el detalle con ingredientes y pasos', (tester) async {
       await abrirRecetas(tester);
 
@@ -114,6 +125,10 @@ void main() {
       expect(find.text('1 receta'), findsOneWidget);
       expect(tarjeta('Tortilla de calabacín'), findsOneWidget);
       expect(find.byTooltip('Filtros (2 en uso)'), findsOneWidget);
+      // A screen reader says the whole name, not only the "2" of the badge (found on the emulator)
+      final boton = tester.getSemantics(find.byTooltip('Filtros (2 en uso)'));
+      expect(boton.tooltip, 'Filtros (2 en uso)');
+      expect(boton.label, isEmpty);
     });
 
     testWidgets('sin resultados avisa y "Quitar filtros" vuelve al catálogo completo', (tester) async {
@@ -165,11 +180,15 @@ void main() {
 
       expect(find.textContaining('No se puede conectar con el servidor'), findsOneWidget);
 
+      expect(find.byType(FilterChip), findsNothing);
+
       backend.sinConexion = false;
       await tester.tap(find.widgetWithText(OutlinedButton, 'Reintentar'));
       await tester.pumpAndSettle();
 
       expect(find.text('3 recetas'), findsOneWidget);
+      // The need chips come back too, not only the recipes (found on the emulator)
+      expect(find.widgetWithText(FilterChip, 'Diabetes'), findsOneWidget);
     });
 
     testWidgets('si el token caduca, vuelve al login sin dejar pantallas abiertas', (tester) async {

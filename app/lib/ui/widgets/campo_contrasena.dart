@@ -8,6 +8,7 @@ class CampoContrasena extends StatefulWidget {
     required this.etiqueta,
     required this.validator,
     this.errorServidor,
+    this.ayuda,
     this.autofillHints,
     this.textInputAction = TextInputAction.done,
     this.onFieldSubmitted,
@@ -17,6 +18,9 @@ class CampoContrasena extends StatefulWidget {
   final String etiqueta;
   final FormFieldValidator<String> validator;
   final String? errorServidor;
+
+  /// Hint under the field, for example the minimum length. It is hidden while there is an error.
+  final String? ayuda;
   final Iterable<String>? autofillHints;
   final TextInputAction textInputAction;
   final ValueChanged<String>? onFieldSubmitted;
@@ -43,6 +47,8 @@ class _CampoContrasenaState extends State<CampoContrasena> {
         labelText: widget.etiqueta,
         errorText: widget.errorServidor,
         errorMaxLines: 2,
+        helperText: widget.ayuda,
+        helperMaxLines: 2,
         prefixIcon: const Icon(Icons.lock_outline),
         suffixIcon: IconButton(
           icon: Icon(_oculta ? Icons.visibility_outlined : Icons.visibility_off_outlined),
