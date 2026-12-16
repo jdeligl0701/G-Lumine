@@ -115,6 +115,102 @@ Devuelve el objeto `usuario` del ejemplo anterior. Responde `404 Not Found` si l
 
 Elimina la cuenta. Responde `204 No Content`. Después, el token deja de servir para leer la cuenta y el login con esos datos falla.
 
+### Recetas (RF-06, RF-07, RF-08)
+
+| Método | Ruta | Token | Qué hace | Caso de uso |
+|--------|------|-------|----------|-------------|
+| `GET` | `/api/recetas` | Sí | Busca recetas con filtros. | CU-13, CU-14 |
+| `GET` | `/api/recetas/{id}` | Sí | Devuelve una receta con sus ingredientes y pasos. | CU-13 |
+| `GET` | `/api/necesidades` | Sí | Lista las necesidades alimentarias, para los filtros. | CU-14 |
+
+#### `GET /api/recetas`
+
+Todos los parámetros son opcionales. Los que se usan se combinan entre sí: una receta solo aparece si los cumple **todos**.
+
+| Parámetro | Ejemplo | Qué filtra |
+|-----------|---------|------------|
+| `q` | `ensalada` | El título contiene el texto (sin distinguir mayúsculas). |
+| `necesidad` | `VEGANA` | La receta tiene esa etiqueta. Se puede repetir (`necesidad=VEGANA&necesidad=CELIAQUIA`) o separar por comas (`necesidad=VEGANA,CELIAQUIA`): la receta debe tenerlas todas. |
+| `categoria` | `Comida` | Categoría exacta (sin distinguir mayúsculas): `Desayuno`, `Comida`, `Merienda`, `Cena`... |
+| `dificultad` | `FACIL` | `FACIL`, `MEDIA` o `DIFICIL`. |
+| `tiempoMax` | `30` | Tiempo de preparación máximo, en minutos. |
+| `ingrediente` | `garbanzo` | Algún ingrediente contiene el texto. |
+| `pagina` | `0` | Número de página, empezando en 0. Por defecto, 0. |
+| `tamano` | `20` | Recetas por página, entre 1 y 50. Por defecto, 20. |
+
+Las recetas se devuelven ordenadas por título. Ejemplo: `GET /api/recetas?necesidad=VEGANA&tiempoMax=20`
+
+```json
+{
+  "contenido": [
+    {
+      "id": 1,
+      "titulo": "Ensalada de garbanzos con verduras",
+      "categoria": "Comida",
+      "dificultad": "FACIL",
+      "tiempoMinutos": 15,
+      "raciones": 2,
+      "imagenUrl": null,
+      "necesidades": [
+        { "codigo": "DIABETES", "nombre": "Diabetes" },
+        { "codigo": "VEGANA", "nombre": "Vegana" }
+      ]
+    }
+  ],
+  "pagina": 0,
+  "tamano": 20,
+  "totalElementos": 1,
+  "totalPaginas": 1
+}
+```
+
+- Si no hay resultados, `contenido` llega vacío y `totalElementos` vale 0. La app debe avisar de que no hay coincidencias (RF-08).
+- Las etiquetas traen `nombre` para mostrarlas con texto y no solo con color (RF-07).
+- Responde `400 Bad Request` si una necesidad no existe (`necesidad=PALEO`), la dificultad no es válida o `tiempoMax` no es mayor que cero. El campo `errores` indica qué parámetro falla.
+
+#### `GET /api/recetas/{id}`
+
+Devuelve los mismos datos que el resumen, más `descripcion`, `ingredientes` y `pasos` (en orden):
+
+```json
+{
+  "id": 5,
+  "titulo": "Lentejas estofadas con verduras",
+  "descripcion": "Guiso de legumbres tradicional sin carne.",
+  "categoria": "Comida",
+  "dificultad": "MEDIA",
+  "tiempoMinutos": 50,
+  "raciones": 4,
+  "imagenUrl": null,
+  "necesidades": [ { "codigo": "VEGANA", "nombre": "Vegana" } ],
+  "ingredientes": [
+    { "nombre": "Lentejas pardinas", "cantidad": 300.00, "unidad": "g" },
+    { "nombre": "Sal", "cantidad": null, "unidad": null }
+  ],
+  "pasos": [
+    { "numero": 1, "descripcion": "Pica la cebolla, el pimiento y la zanahoria y sofríelos en el aceite." }
+  ]
+}
+```
+
+`cantidad` y `unidad` pueden ser `null` en ingredientes como la sal ("al gusto"). Responde `404 Not Found` si la receta no existe.
+
+#### `GET /api/necesidades`
+
+```json
+[
+  { "codigo": "DIABETES", "nombre": "Diabetes" },
+  { "codigo": "CELIAQUIA", "nombre": "Sin gluten (celiaquía)" },
+  { "codigo": "SIN_LACTOSA", "nombre": "Sin lactosa" },
+  { "codigo": "VEGETARIANA", "nombre": "Vegetariana" },
+  { "codigo": "VEGANA", "nombre": "Vegana" }
+]
+```
+
+#### Datos iniciales
+
+Al arrancar, el backend crea las 5 necesidades alimentarias si no existen. Si no hay ninguna receta, crea también 6 recetas de ejemplo para probar la app. **Son ejemplos:** antes de usar datos reales hay que revisar sus etiquetas, sobre todo la de diabetes, con fuentes fiables.
+
 ## Pruebas
 
 ```
@@ -122,4 +218,6 @@ cd backend
 ./mvnw test
 ```
 
-Las pruebas de `AuthIntegrationTest` usan la base de datos local. Crean una cuenta con un correo aleatorio y la eliminan al terminar.
+Las pruebas de `AuthIntegrationTest` y `RecetaIntegrationTest` usan la base de datos local. Crean cuentas y recetas con nombres aleatorios y las eliminan al terminar.
+
+Si VS Code tiene abierto el backend, su extensión de Java también compila en `backend/target/` y a veces deja clases a medias. Si una prueba falla con `Unresolved compilation problems`, ejecuta `./mvnw clean test`.
