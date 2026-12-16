@@ -99,6 +99,25 @@ Se midió el contraste entre el texto y el fondo en las capturas del emulador, c
 
 Todos superan el mínimo de 4,5:1 del nivel AA.
 
+## Capturas
+
+Capturas del emulador Pixel 7 tomadas durante las pruebas manuales, en la carpeta [capturas](capturas/). Los datos que aparecen son de la cuenta de prueba.
+
+| Captura | Pantalla | Caso |
+|---------|----------|------|
+| [login.png](capturas/login.png) | Iniciar sesión | CP-04 |
+| [login-error.png](capturas/login-error.png) | Iniciar sesión con la contraseña mal | CP-04 |
+| [registro.png](capturas/registro.png) | Crear cuenta, con la pista de la contraseña | CP-01 |
+| [inicio.png](capturas/inicio.png) | Inicio, tras volver a abrir la app | CP-12 |
+| [recetas.png](capturas/recetas.png) | Lista de recetas con un filtro en uso | CP-06, CP-07 |
+| [recetas-filtros.png](capturas/recetas-filtros.png) | Hoja de filtros | CP-06 |
+| [receta-detalle.png](capturas/receta-detalle.png) | Detalle de una receta | CP-08 |
+| [alimentos.png](capturas/alimentos.png) | Búsqueda "pan sin gluten" | CP-09 |
+| [alimento-ficha.png](capturas/alimento-ficha.png) | Ficha de un alimento | CP-10 |
+| [sin-conexion.png](capturas/sin-conexion.png) | Aviso sin conexión con Reintentar | CP-11 |
+| [antes-e01-tarjetas.png](capturas/antes-e01-tarjetas.png) | Recetas antes de corregir E-01: tarjetas de anchos distintos | E-01 |
+| [antes-e04-registro.png](capturas/antes-e04-registro.png) | Crear cuenta antes de corregir E-04: pista debajo del error | E-04 |
+
 ## Pendiente
 
 - Pruebas de insulina, glucosa e historial (RF-01, RF-02, RF-03, RF-12, RNF-03 sin conexión y RNF-04), cuando estén hechas #8, #12 y #13.
