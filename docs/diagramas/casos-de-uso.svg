@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1713" height="1350" viewBox="0 0 1713 1350" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#444" stroke-width="1.5"/></marker></defs>
+<rect width="1713" height="1350" fill="#ffffff"/>
+<rect x="210" y="40" width="1363" height="1250" rx="6" fill="#f7f9fc" stroke="#2b4a6f" stroke-width="2"/>
+<text x="891.5" y="66" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b4a6f">Sistema G-Lumine</text>
+<line x1="112" y1="640" x2="476.6" y2="120.5" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="563.4" y2="199.9" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="621.1" y2="279.0" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="658.8" y2="357.5" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="679.3" y2="434.9" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="678.8" y2="589.7" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="688.8" y2="770.1" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="683.0" y2="864.4" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="634.2" y2="1001.1" stroke="#333" stroke-width="1.4"/>
+<line x1="112" y1="640" x2="477.3" y2="1179.5" stroke="#333" stroke-width="1.4"/>
+<line x1="613.0" y1="1210" x2="1624" y2="1210" stroke="#333" stroke-width="1.4"/>
+<line x1="1023.7" y1="521.1" x2="872.3" y2="558.9" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="948.0" y="536.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="993.0" y1="580.0" x2="903.0" y2="580.0" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="948.0" y="576.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="1023.7" y1="638.9" x2="872.3" y2="601.1" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="948.0" y="616.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="1314.3" y1="633.4" x2="1211.7" y2="646.6" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="1263.0" y="636.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="1314.3" y1="686.6" x2="1211.7" y2="673.4" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="1263.0" y="676.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="983.7" y1="823.9" x2="875.3" y2="806.1" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="929.5" y="811.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="981.5" y1="855.1" x2="848.5" y2="874.9" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="915.0" y="861.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="911.7" y1="971.1" x2="760.3" y2="1008.9" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="836.0" y="986.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="881.0" y1="1030.0" x2="791.0" y2="1030.0" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="836.0" y="1026.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<line x1="911.7" y1="1088.9" x2="760.3" y2="1051.1" stroke="#444" stroke-width="1.3" stroke-dasharray="6 4" marker-end="url(#flecha)"/>
+<text x="836.0" y="1066.0" text-anchor="middle" font-size="11" fill="#555" stroke="#f7f9fc" stroke-width="4" paint-order="stroke">«extend»</text>
+<ellipse cx="498" cy="90" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="498" y="86.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-01</text>
+<text x="498" y="101.5" text-anchor="middle" font-size="13" fill="#111">Registrarse</text>
+<ellipse cx="594" cy="170" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="594" y="166.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-02</text>
+<text x="594" y="181.5" text-anchor="middle" font-size="13" fill="#111">Iniciar sesión</text>
+<ellipse cx="662" cy="250" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="662" y="239.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-03</text>
+<text x="662" y="254.0" text-anchor="middle" font-size="13" fill="#111">Aceptar aviso y</text>
+<text x="662" y="269.0" text-anchor="middle" font-size="13" fill="#111">consentimiento</text>
+<ellipse cx="712" cy="330" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="712" y="319.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-04</text>
+<text x="712" y="334.0" text-anchor="middle" font-size="13" fill="#111">Registrar dosis de</text>
+<text x="712" y="349.0" text-anchor="middle" font-size="13" fill="#111">insulina</text>
+<ellipse cx="748" cy="410" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="748" y="399.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-05</text>
+<text x="748" y="414.0" text-anchor="middle" font-size="13" fill="#111">Consultar ayuda</text>
+<text x="748" y="429.0" text-anchor="middle" font-size="13" fill="#111">orientativa (opcional)</text>
+<ellipse cx="1108" cy="500" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1108" y="489.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-07</text>
+<text x="1108" y="504.0" text-anchor="middle" font-size="13" fill="#111">Filtrar historial por</text>
+<text x="1108" y="519.0" text-anchor="middle" font-size="13" fill="#111">fechas</text>
+<ellipse cx="788" cy="580" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="788" y="576.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-06</text>
+<text x="788" y="591.5" text-anchor="middle" font-size="13" fill="#111">Consultar historial</text>
+<ellipse cx="1108" cy="580" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1108" y="576.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-08</text>
+<text x="1108" y="591.5" text-anchor="middle" font-size="13" fill="#111">Ver gráficas</text>
+<ellipse cx="1108" cy="660" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1108" y="656.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-09</text>
+<text x="1108" y="671.5" text-anchor="middle" font-size="13" fill="#111">Consultar registro</text>
+<ellipse cx="1418" cy="620" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1418" y="616.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-10</text>
+<text x="1418" y="631.5" text-anchor="middle" font-size="13" fill="#111">Editar registro</text>
+<ellipse cx="1418" cy="700" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1418" y="696.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-11</text>
+<text x="1418" y="711.5" text-anchor="middle" font-size="13" fill="#111">Eliminar registro</text>
+<ellipse cx="777" cy="790" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="777" y="786.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-12</text>
+<text x="777" y="801.5" text-anchor="middle" font-size="13" fill="#111">Consultar alimentos</text>
+<ellipse cx="1082" cy="840" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="1082" y="836.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-14</text>
+<text x="1082" y="851.5" text-anchor="middle" font-size="13" fill="#111">Buscar y filtrar</text>
+<ellipse cx="748" cy="890" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="748" y="886.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-13</text>
+<text x="748" y="901.5" text-anchor="middle" font-size="13" fill="#111">Consultar recetas</text>
+<ellipse cx="996" cy="950" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="996" y="939.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-16</text>
+<text x="996" y="954.0" text-anchor="middle" font-size="13" fill="#111">Eliminar mi cuenta y mis</text>
+<text x="996" y="969.0" text-anchor="middle" font-size="13" fill="#111">datos</text>
+<ellipse cx="676" cy="1030" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="676" y="1019.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-15</text>
+<text x="676" y="1034.0" text-anchor="middle" font-size="13" fill="#111">Gestionar perfil y</text>
+<text x="676" y="1049.0" text-anchor="middle" font-size="13" fill="#111">preferencias</text>
+<ellipse cx="996" cy="1030" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="996" y="1019.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-17</text>
+<text x="996" y="1034.0" text-anchor="middle" font-size="13" fill="#111">Consultar aviso</text>
+<text x="996" y="1049.0" text-anchor="middle" font-size="13" fill="#111">informativo</text>
+<ellipse cx="996" cy="1110" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6"/>
+<text x="996" y="1106.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-18</text>
+<text x="996" y="1121.5" text-anchor="middle" font-size="13" fill="#111">Cerrar sesión</text>
+<ellipse cx="498" cy="1210" rx="115.0" ry="31.0" fill="#e3eefb" stroke="#2b4a6f" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="498" y="1199.0" text-anchor="middle" font-size="11" font-weight="bold" fill="#2b4a6f">CU-19</text>
+<text x="498" y="1214.0" text-anchor="middle" font-size="13" fill="#111">Gestionar recordatorios</text>
+<text x="498" y="1229.0" text-anchor="middle" font-size="13" fill="#111">(opcional)</text>
+<g stroke="#222" stroke-width="2" fill="none"><circle cx="90" cy="612" r="12" fill="#fff"/><line x1="90" y1="624" x2="90" y2="656"/><line x1="70" y1="636" x2="110" y2="636"/><line x1="90" y1="656" x2="74" y2="682"/><line x1="90" y1="656" x2="106" y2="682"/></g>
+<text x="90" y="702" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Persona</text>
+<text x="90" y="718" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">usuaria</text>
+<g stroke="#222" stroke-width="2" fill="none"><circle cx="1648" cy="1172" r="12" fill="#fff"/><line x1="1648" y1="1184" x2="1648" y2="1216"/><line x1="1628" y1="1196" x2="1668" y2="1196"/><line x1="1648" y1="1216" x2="1632" y2="1242"/><line x1="1648" y1="1216" x2="1664" y2="1242"/></g>
+<text x="1648" y="1262" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Sistema de</text>
+<text x="1648" y="1278" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">notificaciones</text>
+<text x="222" y="1278" font-size="11" fill="#666">Borde discontinuo: caso de uso opcional (fuera del MVP si no hay tiempo).</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyYzY5Y2YxMC1iZmIwLTQzZjYtOWE3OS0zYzA2ZDA5OWQ4MjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaE3zYGrOU9XaSDg8vcpT+gsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxODgwY2FiNy1lZmZjLTQ3NzUtOWQ0My02NTFiYzcwOWZlYWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNocZ0GzM6Z4+vwhMk1YL7sTQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggP/7RsGiqh0Hzs/Je+YNKcbFXD1zKEu7rdAzvRuyJYVikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaB7pzJAE8TkwjmbltGzjWSAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIK1nN3IpmqFU0ylzdK2okryT0hK89ieCLUEXOVW3ygIGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS9TZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJjNjljZjEwLWJmYjAtNDNmNi05YTc5LTNjMDZkMDk5ZDgyOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRmMGJkY2NjLWY3OWMtNDAzNy1iMzJlLTJkM2FkYWFiZWRlMXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA//tGwaKqHQfOz8l75g0pxsVcPXMoS7ut0DO9G7IlhWKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggPcW2O7DO0BwkODkDxSk0+WQ1B2y+Kcfvj4lEg5/207WiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBbTBJQ8VDOdOr6NEjzFSTBzxYBBMSSqg4s+40LmzoNJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGsEN10HD/srjDvQXYJtDE8JSS0LE3eOaqmjENLzRG6Afym94Et7ktvghLJqajnq6jI4qIGOYo2gfvm0LlHl9Rs=</c2pa:manifest></metadata></svg>

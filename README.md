@@ -5,7 +5,7 @@ Autoras: Julia Delgado Iglesias y María Pérez Jordán
 
 ## Descripción
 
-G-Lumina es una aplicación móvil que busca reunir información sobre 
+G-Lumine es una aplicación móvil que busca reunir información sobre 
 diabetes y nutrición en un solo lugar. Su propósito es facilitar el 
 registro de datos relacionados con la insulina y permitir a los 
 usuarios buscar alimentos y recetas adaptados a diversas problemas 
