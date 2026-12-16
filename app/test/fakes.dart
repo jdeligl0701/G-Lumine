@@ -34,17 +34,20 @@ class BackendFalso {
         ? <String, dynamic>{}
         : jsonDecode(peticion.body) as Map<String, dynamic>;
 
+    // Like the real backend: the email does not depend on capital letters
+    final email = (cuerpo['email'] as String?)?.trim().toLowerCase();
+
     switch (peticion.url.path) {
       case '/api/auth/login':
-        if (cuerpo['email'] == 'ana@mail.com' && cuerpo['password'] == 'contrasena123') {
+        if (email == 'ana@mail.com' && cuerpo['password'] == 'contrasena123') {
           return _json(200, respuestaSesion());
         }
         return _json(401, {'status': 401, 'detail': 'El correo o la contraseña no son correctos'});
       case '/api/auth/register':
-        if (cuerpo['email'] == 'ana@mail.com') {
+        if (email == 'ana@mail.com') {
           return _json(409, {'status': 409, 'detail': 'Ya existe una cuenta con ese correo'});
         }
-        return _json(201, respuestaSesion(email: cuerpo['email'] as String, nombre: cuerpo['nombre'] as String));
+        return _json(201, respuestaSesion(email: email!, nombre: cuerpo['nombre'] as String));
       case '/api/usuarios/me':
         if (peticion.headers['Authorization'] == 'Bearer token-valido') {
           return _json(200, usuarioJson(nombre: 'Ana actualizada'));
