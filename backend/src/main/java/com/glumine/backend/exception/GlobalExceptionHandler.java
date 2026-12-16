@@ -51,6 +51,16 @@ public class GlobalExceptionHandler {
 		return ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, ex.getMessage());
 	}
 
+	@ExceptionHandler(AlimentoNoEncontradoException.class)
+	ProblemDetail alimentoNoEncontrado(AlimentoNoEncontradoException ex) {
+		return ProblemDetail.forStatusAndDetail(HttpStatus.NOT_FOUND, ex.getMessage());
+	}
+
+	@ExceptionHandler(FuenteExternaNoDisponibleException.class)
+	ProblemDetail fuenteExternaNoDisponible(FuenteExternaNoDisponibleException ex) {
+		return ProblemDetail.forStatusAndDetail(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
+	}
+
 	@ExceptionHandler(NecesidadDesconocidaException.class)
 	ProblemDetail necesidadDesconocida(NecesidadDesconocidaException ex) {
 		return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, ex.getMessage());

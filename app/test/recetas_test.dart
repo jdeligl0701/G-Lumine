@@ -19,7 +19,7 @@ void main() {
   Future<void> abrirRecetas(WidgetTester tester) async {
     final auth = backend.controlador(storage);
     await auth.iniciar();
-    await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi));
+    await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi, alimentoApi: backend.alimentoApi));
     await tester.pumpAndSettle();
     await tester.tap(find.text('Recetas'));
     await tester.pumpAndSettle();
@@ -157,7 +157,7 @@ void main() {
     testWidgets('sin conexión muestra el aviso y "Reintentar" vuelve a buscar', (tester) async {
       final auth = backend.controlador(storage);
       await auth.iniciar();
-      await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi));
+      await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi, alimentoApi: backend.alimentoApi));
       await tester.pumpAndSettle();
       backend.sinConexion = true;
       await tester.tap(find.text('Recetas'));

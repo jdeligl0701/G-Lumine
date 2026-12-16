@@ -1,16 +1,19 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/alimento_api.dart';
 import '../../data/receta_api.dart';
 import '../../logic/auth_controller.dart';
+import 'alimentos_screen.dart';
 import 'recetas_screen.dart';
 
 /// Home screen: greets the user, opens the sections and lets them log out (CU-18).
 /// The insulin section will be added here (#12).
 class InicioScreen extends StatelessWidget {
-  const InicioScreen({super.key, required this.auth, required this.recetaApi});
+  const InicioScreen({super.key, required this.auth, required this.recetaApi, required this.alimentoApi});
 
   final AuthController auth;
   final RecetaApi recetaApi;
+  final AlimentoApi alimentoApi;
 
   Future<void> _confirmarCerrarSesion(BuildContext context) async {
     final confirmado = await showDialog<bool>(
@@ -68,6 +71,20 @@ class InicioScreen extends StatelessWidget {
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
                     builder: (_) => RecetasScreen(api: recetaApi, auth: auth),
+                  )),
+                ),
+              ),
+              const SizedBox(height: 12),
+              Card(
+                clipBehavior: Clip.antiAlias,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                  leading: const Icon(Icons.local_grocery_store_outlined, size: 32),
+                  title: const Text('Alimentos'),
+                  subtitle: const Text('Consulta los hidratos y las etiquetas de un alimento'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => AlimentosScreen(api: alimentoApi, auth: auth),
                   )),
                 ),
               ),

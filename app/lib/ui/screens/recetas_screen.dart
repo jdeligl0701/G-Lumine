@@ -4,6 +4,8 @@ import '../../data/receta_api.dart';
 import '../../logic/auth_controller.dart';
 import '../../logic/recetas_controller.dart';
 import '../../models/receta.dart';
+import '../widgets/aviso_centrado.dart';
+import '../widgets/chips_necesidades.dart';
 import '../widgets/etiqueta_necesidad.dart';
 import '../widgets/filtros_sheet.dart';
 import '../widgets/mensaje_error.dart';
@@ -93,7 +95,12 @@ class _RecetasScreenState extends State<RecetasScreen> {
                   ),
                 ),
               ),
-              if (_recetas.necesidades.isNotEmpty) _chipsNecesidades(),
+              if (_recetas.necesidades.isNotEmpty)
+                ChipsNecesidades(
+                  necesidades: _recetas.necesidades,
+                  seleccion: _recetas.filtros.necesidades,
+                  alPulsar: _recetas.alternarNecesidad,
+                ),
               Expanded(child: _resultados()),
             ],
           ),
@@ -102,33 +109,12 @@ class _RecetasScreenState extends State<RecetasScreen> {
     );
   }
 
-  Widget _chipsNecesidades() {
-    final seleccion = _recetas.filtros.necesidades;
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      padding: const EdgeInsets.symmetric(horizontal: 16),
-      child: Row(
-        children: [
-          for (final necesidad in _recetas.necesidades)
-            Padding(
-              padding: const EdgeInsets.only(right: 8),
-              child: FilterChip(
-                label: Text(necesidad.nombre),
-                selected: seleccion.contains(necesidad.codigo),
-                onSelected: (_) => _recetas.alternarNecesidad(necesidad.codigo),
-              ),
-            ),
-        ],
-      ),
-    );
-  }
-
   Widget _resultados() {
     if (_recetas.cargando && _recetas.recetas.isEmpty) {
       return const Center(child: CircularProgressIndicator(semanticsLabel: 'Buscando recetas'));
     }
     if (_recetas.error != null && _recetas.recetas.isEmpty) {
-      return _Aviso(
+      return AvisoCentrado(
         icono: Icons.cloud_off,
         texto: _recetas.error!,
         boton: 'Reintentar',
@@ -139,7 +125,7 @@ class _RecetasScreenState extends State<RecetasScreen> {
     if (_recetas.recetas.isEmpty) {
       // CU-14, 3a: no results
       final hayFiltros = _recetas.filtros.hayFiltros || _recetas.filtros.texto.trim().isNotEmpty;
-      return _Aviso(
+      return AvisoCentrado(
         icono: Icons.search_off,
         texto: hayFiltros
             ? 'No hay recetas que cumplan todos los filtros. Prueba a quitar alguno.'
@@ -224,48 +210,6 @@ class _TarjetaReceta extends StatelessWidget {
                   runSpacing: 6,
                   children: [for (final n in receta.necesidades) EtiquetaNecesidad(n)],
                 ),
-              ],
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Message in the middle of the screen: no results or an error.
-class _Aviso extends StatelessWidget {
-  const _Aviso({
-    required this.icono,
-    required this.texto,
-    this.boton,
-    this.alPulsar,
-    this.esError = false,
-  });
-
-  final IconData icono;
-  final String texto;
-  final String? boton;
-  final VoidCallback? alPulsar;
-  final bool esError;
-
-  @override
-  Widget build(BuildContext context) {
-    final colores = Theme.of(context).colorScheme;
-    return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.all(32),
-        child: Semantics(
-          liveRegion: true,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(icono, size: 48, color: esError ? colores.error : colores.onSurfaceVariant),
-              const SizedBox(height: 16),
-              Text(texto, textAlign: TextAlign.center, style: Theme.of(context).textTheme.bodyLarge),
-              if (boton != null) ...[
-                const SizedBox(height: 16),
-                OutlinedButton(onPressed: alPulsar, child: Text(boton!)),
               ],
             ],
           ),

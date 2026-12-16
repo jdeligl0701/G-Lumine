@@ -17,7 +17,7 @@ void main() {
   Future<void> abrirApp(WidgetTester tester) async {
     final auth = backend.controlador(storage);
     await auth.iniciar();
-    await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi));
+    await tester.pumpWidget(GLumineApp(auth: auth, recetaApi: backend.recetaApi, alimentoApi: backend.alimentoApi));
     await tester.pumpAndSettle();
   }
 

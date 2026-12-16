@@ -13,8 +13,7 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
 /**
- * Ingredient of a recipe (RF-06). The link to the food card (alimento_id in the ER diagram)
- * will be added with the food search (#14).
+ * Ingredient of a recipe (RF-06). It may link to the card of a food (alimento_id), but it is not required.
  */
 @Entity
 @Table(name = "ingrediente_receta")
@@ -27,6 +26,11 @@ public class IngredienteReceta {
 	@ManyToOne(fetch = FetchType.LAZY, optional = false)
 	@JoinColumn(name = "receta_id", nullable = false)
 	private Receta receta;
+
+	/** Optional link to the food card. */
+	@ManyToOne(fetch = FetchType.LAZY)
+	@JoinColumn(name = "alimento_id")
+	private Alimento alimento;
 
 	@Column(nullable = false, length = 100)
 	private String nombre;
@@ -63,5 +67,13 @@ public class IngredienteReceta {
 
 	public String getUnidad() {
 		return unidad;
+	}
+
+	public Alimento getAlimento() {
+		return alimento;
+	}
+
+	public void setAlimento(Alimento alimento) {
+		this.alimento = alimento;
 	}
 }

@@ -90,7 +90,7 @@ public final class RecetaFiltros {
 	}
 
 	/** "%texto%" in lower case, escaping % and _ so the user cannot write wildcards. */
-	private static String patron(String texto) {
+	static String patron(String texto) {
 		String limpio = texto.trim().toLowerCase(Locale.ROOT)
 				.replace("\\", "\\\\")
 				.replace("%", "\\%")
