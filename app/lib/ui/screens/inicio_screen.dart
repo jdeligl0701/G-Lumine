@@ -1,13 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/receta_api.dart';
 import '../../logic/auth_controller.dart';
+import 'recetas_screen.dart';
 
-/// Home screen. For now it only greets the user and lets them log out (CU-18);
-/// the insulin and recipe sections will be added here (#12, #15).
+/// Home screen: greets the user, opens the sections and lets them log out (CU-18).
+/// The insulin section will be added here (#12).
 class InicioScreen extends StatelessWidget {
-  const InicioScreen({super.key, required this.auth});
+  const InicioScreen({super.key, required this.auth, required this.recetaApi});
 
   final AuthController auth;
+  final RecetaApi recetaApi;
 
   Future<void> _confirmarCerrarSesion(BuildContext context) async {
     final confirmado = await showDialog<bool>(
@@ -54,8 +57,20 @@ class InicioScreen extends StatelessWidget {
                 header: true,
                 child: Text('Hola, $nombre', style: Theme.of(context).textTheme.headlineSmall),
               ),
-              const SizedBox(height: 8),
-              const Text('Aquí podrás registrar tu insulina y consultar alimentos y recetas.'),
+              const SizedBox(height: 24),
+              Card(
+                clipBehavior: Clip.antiAlias,
+                child: ListTile(
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+                  leading: const Icon(Icons.menu_book_outlined, size: 32),
+                  title: const Text('Recetas'),
+                  subtitle: const Text('Busca recetas según tu alimentación'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => RecetasScreen(api: recetaApi, auth: auth),
+                  )),
+                ),
+              ),
             ],
           ),
         ),
